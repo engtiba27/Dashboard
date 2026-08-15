@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Analytics Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>User Analytics Dashboard</h1>
+
+    <div class="controls-toolbar">
+        <div class="left-controls">
+            <button id="refreshBtn">Refresh Dashboard</button>
+            <input type="search" id="searchInput" placeholder="Search users...">
+        </div>
+
+        <select id="sortSelect">
+            <option value="default">Sort By</option>
+            <option value="nameAZ">Name (A-Z)</option>
+            <option value="posts">Most Posts</option>
+            <option value="comments">Most Comments</option>
+        </select>
+    </div>
+
+    <div id="loading">Loading dashboard...</div>
+    <div id="errorMessage"></div>
+
+    <div id="totalStats"></div>
+    <div id="mostActiveUser"></div>
+
+    <div id="usersContainer"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
